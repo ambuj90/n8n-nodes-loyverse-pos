@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-loyverse-pos.loyverse",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Sales", "Data & Storage"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://help.loyverse.com/help/loyverse-api"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/ambuj90/n8n-nodes-loyverse-pos#readme"
+			}
+		]
+	}
+}

@@ -1,0 +1,56 @@
+{
+	"name": "n8n-nodes-loyverse-pos",
+	"version": "0.1.0",
+	"description": "n8n community node for Loyverse POS: receipts, items, variants, customers, stock and stores",
+	"license": "MIT",
+	"homepage": "https://github.com/ambuj90/n8n-nodes-loyverse-pos#readme",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"loyverse",
+		"pos",
+		"point-of-sale",
+		"retail"
+	],
+	"author": {
+		"name": "Ambuj Sharma",
+		"url": "https://ambujsharma.com",
+		"email": "ambujsharma90@gmail.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/ambuj90/n8n-nodes-loyverse-pos.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/LoyverseApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Loyverse/Loyverse.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "21.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
